@@ -1,0 +1,16 @@
+<svg width="640" height="780" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round" viewBox="-40 0 640 780">
+<title>Pinheiro na areia</title>
+<g stroke="#12382C" stroke-width="7"><path d="M500 760c-56-120-54-330 14-440 62 118 58 320 14 440Z" fill="#E6B94F" transform="rotate(7 510 540)"/><path d="M514 350v380" stroke="#D94F40" stroke-width="14" transform="rotate(7 510 540)"/></g>
+<g stroke="#12382C" stroke-width="7">
+<path d="M250 610h60v60h-60Z" fill="#A8643C"/><path d="M212 658h136l-16 84H228Z" fill="#D94F40"/><path d="M206 648h148v26H206Z" fill="#E6B94F"/><path d="M232 706h96" stroke="#F5EBD5" stroke-width="9" stroke-dasharray="1 19"/>
+<path d="M280 330c60 104 122 176 216 238-14 34-46 40-66 26-14 32-56 36-74 10-18 30-58 30-76 4-18 26-58 26-76-4-18 26-60 22-74-10-20 14-52 8-66-26 94-62 156-134 216-238Z" fill="#174B3A"/>
+<path d="M280 212c50 92 98 146 172 196-10 32-40 36-58 24-14 28-48 30-64 8-14 22-42 22-50 4-8 18-36 18-50-4-16 22-50 20-64-8-18 12-48 8-58-24 74-50 122-104 172-196Z" fill="#2F7455"/>
+<path d="M280 100c36 72 72 114 126 152-8 28-32 32-48 22-12 22-38 24-50 8-8 14-20 16-28 6-8 10-20 8-28-6-12 16-38 14-50-8-16 10-40 6-48-22 54-38 90-80 126-152Z" fill="#174B3A"/>
+</g>
+<g stroke="#8DB37A" stroke-width="6"><path d="M262 172l-10 18M284 158v22M306 190l8 14M224 232l-12 14M236 320l-14 20M330 316l12 18M284 300v20M182 392l-12 12M232 476l-14 20M348 480l14 20M286 466v22M150 552l-12 12M420 554l12 12M400 392l8 10"/></g>
+<g stroke="#12382C"><path d="M196 226c56 34 122 30 174-4M150 380c84 46 184 40 254-9M112 540c106 56 236 50 326-5" stroke-width="20"/></g>
+<g stroke="#E6B94F"><path d="M196 226c56 34 122 30 174-4M150 380c84 46 184 40 254-9M112 540c106 56 236 50 326-5" stroke-width="8" stroke-dasharray="1 14"/></g>
+<g stroke="#12382C" stroke-width="7"><circle cx="246" cy="276" r="20" fill="#D94F40"/><circle cx="330" cy="268" r="17" fill="#A9D8DF"/><circle cx="188" cy="430" r="22" fill="#A9D8DF"/><circle cx="284" cy="438" r="24" fill="#D94F40"/><circle cx="376" cy="420" r="20" fill="#E6B94F"/><circle cx="142" cy="588" r="23" fill="#D94F40"/><circle cx="240" cy="600" r="24" fill="#E6B94F"/><circle cx="342" cy="596" r="24" fill="#A9D8DF"/><circle cx="432" cy="580" r="22" fill="#D94F40"/>
+<path d="M280 18l20 46 50 4-38 33 12 49-44-26-44 26 12-49-38-33 50-4Z" fill="#E6B94F"/><path d="M280 50v42M260 82l20 12 20-12" stroke="#C78F2E" stroke-width="6"/></g>
+<g stroke="#12382C" stroke-width="7"><path d="M196 652h168l-20 112H216Z" fill="#A9D8DF"/><path d="M186 640h188v28H186Z" fill="#FFF9EC"/><path d="M280 684l9 18 20 3-15 14 4 20-18-10-18 10 4-20-15-14 20-3Z" fill="#D94F40"/>
+<path d="M92 690l12 24 26 4-19 18 5 26-24-12-24 12 5-26-19-18 26-4Z" fill="#D94F40"/><path d="M92 712v26M82 734l10 6 10-6" stroke="#A93429" stroke-width="6"/></g></svg>

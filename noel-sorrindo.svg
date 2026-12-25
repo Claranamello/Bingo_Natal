@@ -1,0 +1,17 @@
+<svg width="256" height="354" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round" viewBox="226 18 256 354">
+<title>Rosto do Noel</title>
+<g stroke="#12382C" stroke-width="7"><path d="M254 186c0-46 30-70 68-70s68 24 68 70-26 78-68 78-68-32-68-78Z" fill="#D9946A"/>
+</g>
+<circle cx="268" cy="222" r="17" fill="#D94F40" opacity=".55"/><circle cx="376" cy="222" r="17" fill="#D94F40" opacity=".55"/>
+<g stroke="#12382C" stroke-width="7">
+<path d="M250 206c-14 24-20 52-10 76-2 24 12 40 28 44 6 22 28 32 44 24 14 14 38 8 46-10 22 0 36-16 36-36 16-18 16-60 0-98-8 24-30 34-72 34s-64-10-72-34Z" fill="#FFF9EC"/>
+<path d="M274 288c2 12 8 20 16 24M318 296c0 14 2 24 8 30M362 284c0 12-4 22-10 28" stroke="#C9B58A" stroke-width="6"/>
+<path d="M306 256c8 12 26 12 34 0Z" fill="#A93429" stroke-width="6"/>
+<path d="M322 234c-20-14-50-10-62 14 22 14 50 12 62-6 12 18 42 20 64 6-14-24-44-28-64-14Z" fill="#FFF9EC"/>
+<ellipse cx="322" cy="224" rx="17" ry="14" fill="#D94F40"/>
+<path d="M276 184c8-12 24-12 32 0M336 184c8-12 24-12 32 0" stroke-width="8"/><path d="M274 166c8-6 20-8 30-4M340 162c10-4 22-2 30 4" stroke="#FFF9EC" stroke-width="9"/>
+<path d="M250 138c2-62 40-104 96-102 58 2 98 38 106 92-24-10-42-30-62-36 2 16 2 30 0 46Z" fill="#D94F40"/>
+<path d="M388 90c-10-14-24-22-40-26M282 116c6-24 18-40 34-50" stroke="#A93429" stroke-width="7"/>
+<path d="M246 160c-16-4-20-26-6-34 4-14 22-18 32-10 12-10 28-10 38-2 12-8 28-8 38 2 12-8 26-4 32 4 18-4 32 14 24 28-4 14-16 16-26 12-42-10-88-10-132 0Z" fill="#FFF9EC"/>
+<path d="M432 122c10-12 32-8 36 6 14 8 12 28 0 34-10 12-30 10-36-2-16-6-16-30 0-38Z" fill="#FFF9EC"/></g>
+</svg>

@@ -1,0 +1,66 @@
+<svg width="640" height="740" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 740" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>Papai Noel na cadeira de praia</title>
+<g stroke="#12382C" stroke-width="7">
+<path d="M196 452 118 690M446 452l80 238" stroke-width="26"/><path d="M196 452 118 690M446 452l80 238" stroke="#A8643C" stroke-width="13"/>
+<path d="M176 92c94-13 194-12 290 1l14 380c-104 11-214 12-318-1Z" fill="#F5EBD5"/>
+<path d="M212 88l-9 388 50 4 4-396ZM300 83l-3 398 50 0-2-398ZM390 85l8 395 44-3-12-388Z" fill="#2F7455" stroke="none"/>
+<path d="M176 92c94-13 194-12 290 1l14 380c-104 11-214 12-318-1Z"/>
+<path d="M170 78 156 480M472 78l14 402" stroke-width="26"/><path d="M170 78 156 480M472 78l14 402" stroke="#A8643C" stroke-width="13"/>
+</g>
+<!-- braço atrás da cabeça -->
+<path d="M238 322C180 316 132 276 116 226 150 190 196 170 250 168" stroke="#12382C" stroke-width="62"/>
+<path d="M238 322C180 316 132 276 116 226 150 190 196 170 250 168" stroke="#D9946A" stroke-width="48"/>
+<path d="M246 326C204 324 168 304 144 276" stroke="#12382C" stroke-width="82" stroke-linecap="butt"/>
+<path d="M250 326C206 324 172 305 148 280" stroke="#D94F40" stroke-width="68" stroke-linecap="butt"/>
+<!-- pernas -->
+<path d="M246 520 208 640M396 520l40 120" stroke="#12382C" stroke-width="74"/><path d="M246 520 208 640M396 520l40 120" stroke="#D9946A" stroke-width="60"/>
+<g stroke="#12382C" stroke-width="7">
+<path d="M208 440c70 14 156 14 226 0 22 34 38 78 44 128-34 14-74 16-112 8l-42-68-44 68c-40 8-80 6-114-8 6-50 20-92 42-128Z" fill="#E6B94F"/>
+<path d="M172 540c34 12 76 14 116 6M356 546c40 8 82 6 118-6" stroke="#174B3A" stroke-width="9"/>
+<!-- camisa -->
+<path d="M238 288c54-20 114-20 168 0 34 34 56 88 54 140-2 18-10 34-22 44-76 16-158 16-234 0-14-12-20-26-20-44-2-52 20-106 54-140Z" fill="#D94F40"/>
+</g>
+<!-- estampa -->
+<g fill="#F5EBD5"><path id="nF" d="M218 398c-16-8-18-24-10-34 12 6 16 20 10 34Zm0 0c-4-18 6-30 20-32 4 14-4 28-20 32Zm0 0c10-14 26-14 36-4-8 12-24 14-36 4Zm0 0c-18-2-28 10-26 22 14 2 26-8 26-22Z"/><use href="#nF" x="184" y="18"/><use href="#nF" x="152" y="-52"/></g>
+<g fill="#A93429"><circle cx="262" cy="428" r="7"/><circle cx="366" cy="436" r="7"/><circle cx="432" cy="362" r="7"/><circle cx="240" cy="346" r="6"/></g>
+<!-- cinto -->
+<path d="M190 434c84 20 178 20 264 0l-4 36c-84 20-172 20-256 0Z" fill="#12382C" stroke="#12382C" stroke-width="7"/>
+<rect x="292" y="434" width="62" height="52" rx="9" fill="#E6B94F" stroke="#12382C" stroke-width="7"/><rect x="309" y="449" width="28" height="22" rx="4" fill="#12382C"/>
+<!-- apoio e braço com coco -->
+<g stroke="#12382C"><path d="M108 446h96M438 446h110" stroke-width="32"/><path d="M108 446h96M438 446h110" stroke="#A8643C" stroke-width="18"/><path d="M116 444h50M462 444h40" stroke="#D08A55" stroke-width="5"/></g>
+<path d="M400 326c42 18 68 48 82 88 22-10 40-28 52-54" stroke="#12382C" stroke-width="62"/>
+<path d="M400 326c42 18 68 48 82 88 22-10 40-28 52-54" stroke="#D9946A" stroke-width="48"/>
+<path d="M392 324c34 10 58 30 76 58" stroke="#12382C" stroke-width="82" stroke-linecap="butt"/><path d="M388 323c36 10 60 30 76 53" stroke="#D94F40" stroke-width="68" stroke-linecap="butt"/>
+<g stroke="#12382C" stroke-width="7">
+<path d="M556 262 580 168l26-10" stroke-width="16"/><path d="M556 262 580 168l26-10" stroke="#D94F40" stroke-width="6"/>
+<path d="M532 262 514 176"/><path d="M466 196c6-34 80-48 100-14-30-2-72 4-100 14Z" fill="#E6B94F"/><path d="M500 188c0-14 8-22 14-24 8 4 16 10 18 20" stroke-width="5"/>
+<path d="M484 282c-8 52 20 88 60 88s68-36 60-88c-30-16-92-16-120 0Z" fill="#2F7455"/>
+<ellipse cx="544" cy="277" rx="58" ry="18" fill="#FFF9EC"/><ellipse cx="544" cy="279" rx="36" ry="8" fill="#A9D8DF" stroke="none"/>
+<path d="M556 280 562 254" stroke-width="14"/><path d="M556 279 562 254" stroke="#D94F40" stroke-width="5"/>
+<path d="M586 310c0 16-6 28-14 36" stroke="#8DB37A" stroke-width="6"/>
+<path d="M498 338c14-10 30-10 42 0M496 354c14-8 28-8 40 0M502 369c10-6 20-6 30 0" stroke="#12382C" stroke-width="22"/><path d="M498 338c14-10 30-10 42 0M496 354c14-8 28-8 40 0M502 369c10-6 20-6 30 0" stroke="#D9946A" stroke-width="11"/>
+<!-- rosto -->
+<path d="M254 186c0-46 30-70 68-70s68 24 68 70-26 78-68 78-68-32-68-78Z" fill="#D9946A"/>
+</g>
+<circle cx="268" cy="222" r="17" fill="#D94F40" opacity=".55"/><circle cx="376" cy="222" r="17" fill="#D94F40" opacity=".55"/>
+<g stroke="#12382C" stroke-width="7">
+<!-- barba -->
+<path d="M250 206c-14 24-20 52-10 76-2 24 12 40 28 44 6 22 28 32 44 24 14 14 38 8 46-10 22 0 36-16 36-36 16-18 16-60 0-98-8 24-30 34-72 34s-64-10-72-34Z" fill="#FFF9EC"/>
+<path d="M274 288c2 12 8 20 16 24M318 296c0 14 2 24 8 30M362 284c0 12-4 22-10 28" stroke="#C9B58A" stroke-width="6"/>
+<path d="M306 256c8 12 26 12 34 0Z" fill="#A93429" stroke-width="6"/>
+<path d="M322 234c-20-14-50-10-62 14 22 14 50 12 62-6 12 18 42 20 64 6-14-24-44-28-64-14Z" fill="#FFF9EC"/>
+<ellipse cx="322" cy="224" rx="17" ry="14" fill="#D94F40"/>
+<!-- óculos -->
+<path d="M256 176h132" stroke-width="10"/><path d="M262 172h54c4 28-6 42-26 42s-30-16-28-42ZM328 172h54c4 28-8 42-28 42s-30-16-26-42Z" fill="#12382C"/>
+<path d="M276 182l-3 14M290 182l-4 18M342 182l-3 14M356 182l-4 18" stroke="#A9D8DF" stroke-width="6"/>
+<!-- gorro -->
+<path d="M250 138c2-62 40-104 96-102 58 2 98 38 106 92-24-10-42-30-62-36 2 16 2 30 0 46Z" fill="#D94F40"/>
+<path d="M388 90c-10-14-24-22-40-26M282 116c6-24 18-40 34-50" stroke="#A93429" stroke-width="7"/>
+<path d="M246 160c-16-4-20-26-6-34 4-14 22-18 32-10 12-10 28-10 38-2 12-8 28-8 38 2 12-8 26-4 32 4 18-4 32 14 24 28-4 14-16 16-26 12-42-10-88-10-132 0Z" fill="#FFF9EC"/>
+<path d="M432 122c10-12 32-8 36 6 14 8 12 28 0 34-10 12-30 10-36-2-16-6-16-30 0-38Z" fill="#FFF9EC"/>
+<!-- chinelos -->
+<path d="M146 612c0-18 22-22 26-8 4-16 26-16 28 0 6-14 24-12 28 2 8-12 26-6 24 10Z" fill="#D9946A"/><path d="M392 616c-2-16 16-22 24-10 4-14 22-16 28-2 2-16 24-16 28 0 4-14 26-10 26 8Z" fill="#D9946A"/>
+<path d="M138 636c0-30 26-32 60-32s62 6 60 36c-2 22-14 36-14 54-2 24-20 36-44 36s-44-12-46-36c0-20-16-34-16-58Z" fill="#A9D8DF"/>
+<path d="M386 640c-2-30 26-36 60-36s60 2 60 32c0 24-16 38-16 58-2 24-22 36-46 36s-42-12-44-36c0-18-12-32-14-54Z" fill="#A9D8DF"/>
+<path d="M164 634c22-8 46-8 68 0M168 654c20-8 40-8 60 0M176 696c14-6 30-6 44 0M412 634c22-8 46-8 68 0M416 654c20-8 40-8 60 0M424 696c14-6 30-6 44 0" stroke="#5FA9B5" stroke-width="7"/>
+</g></svg>

@@ -1,0 +1,8 @@
+<svg width="560" height="760" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 760" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>Guarda-sol</title>
+<g stroke="#12382C" stroke-width="7"><path d="M282 60v684" stroke-width="25"/><path d="M282 60v684" stroke="#A8643C" stroke-width="12"/>
+<path d="M24 268C34 134 142 56 280 54c140 0 246 80 256 212-24 30-62 30-84 2-24 32-66 32-88 2-24 32-62 32-84 0-24 32-64 30-86 0-24 28-64 28-86 0-22 26-60 26-84-2Z" fill="#D94F40"/>
+<path d="M108 270C122 170 190 82 280 54c-52 60-80 130-86 216-24 28-64 28-86 0ZM280 270V54c54 62 80 130 84 216-24 32-62 32-84 0Z" fill="#FFF9EC"/>
+<path d="M280 54c92 28 156 114 172 214-24 32-66 32-88 2-4-86-30-154-84-216Z" fill="#D94F40"/>
+<path d="M62 210c14-46 42-80 78-104M482 176c14 20 22 40 26 62" stroke="#A93429"/>
+<path d="M280 6l12 24 26 4-19 18 5 26-24-12-24 12 5-26-19-18 26-4Z" fill="#E6B94F"/></g></svg>

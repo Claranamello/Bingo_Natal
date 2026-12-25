@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Natal da Nair &amp; Joãozinho | Bingo de Natal 2026</title>
+  <meta name="description" content="O bingo da família: gere sua cartela, marque os números e complete o álbum de selos.">
+  <meta name="theme-color" content="#174B3A">
+  <link rel="icon" type="image/svg+xml" href="estrela.svg">
+  <link rel="preload" href="Caprasimo-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ TELA 1: PÁGINA INICIAL ============ -->
+  <main class="inicio" id="tela-inicio" hidden>
+    <div class="varal-luzes" aria-hidden="true"></div>
+
+    <div class="inicio-titulo">
+      <!-- As letras animadas são montadas pelo script a partir de data-letreiro -->
+      <h1 aria-label="Natal da Nair &amp; Joãozinho">
+        <span class="letreiro letreiro-creme linha-menor" data-letreiro="Natal da"></span>
+        <span class="letreiro letreiro-vermelho" data-letreiro="Nair &amp;"></span>
+        <span class="letreiro letreiro-vermelho" data-letreiro="Joãozinho"></span>
+      </h1>
+      <p class="etiqueta">Edição Especial de Natal 2026</p>
+    </div>
+
+    <div class="cena" aria-hidden="true">
+      <div class="cena-sol"></div>
+      <div class="cena-morro morro-esq"></div>
+      <div class="cena-morro morro-dir"></div>
+      <div class="cena-mar"><i></i><i></i><i></i><i></i></div>
+      <div class="cena-areia"></div>
+      <img class="cena-coqueiro" src="coqueiro-pisca-pisca.svg" alt="">
+      <img class="cena-guarda-sol" src="guarda-sol.svg" alt="">
+      <img class="cena-pinheiro" src="pinheiro-na-areia.svg" alt="">
+      <img class="cena-noel" src="noel-cadeira-de-praia.svg" alt="">
+    </div>
+
+    <div class="inicio-postal">
+      <form class="postal" id="form-nome" autocomplete="on" novalidate>
+        <div class="postal-texto">
+          <h2 id="postal-titulo">Vamos começar a brincadeira?</h2>
+          <p id="postal-mensagem">Pegue sua cartela, marque as bolas e complete o álbum de selos.</p>
+        </div>
+        <div class="postal-selo" aria-hidden="true">
+          <img src="selo-em-branco.svg" alt="">
+          <img src="noel-sorrindo.svg" alt="">
+        </div>
+        <div class="postal-campo">
+          <label for="campo-nome">Qual é o seu nome?</label>
+          <input id="campo-nome" name="nome" type="text" maxlength="24" autocomplete="given-name"
+                 autocapitalize="words" spellcheck="false" enterkeyhint="go" aria-describedby="erro-nome">
+          <p class="erro" id="erro-nome" role="alert"></p>
+        </div>
+        <button class="botao botao-vermelho" id="btn-gerar" type="submit">Gerar minha cartela</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- ============ TELA 2: CARTELA ============ -->
+  <main class="jogo" id="tela-jogo" hidden>
+    <header class="topo">
+      <h1 class="topo-marca"><img src="assinatura_horizontal.svg" alt="Natal da Nair &amp; Joãozinho" width="1400" height="160"></h1>
+      <button class="participante" id="btn-nome" type="button" aria-label="Trocar nome">
+        <strong id="nome-participante"></strong>
+        <span><span id="numero-rodada"></span> · <u>trocar nome</u></span>
+      </button>
+      <div class="topo-acoes">
+        <button class="botao botao-dourado botao-menor" id="btn-album-topo" type="button">Selos <b id="contador-topo">0/11</b></button>
+        <button class="botao botao-creme botao-menor" id="btn-nova-rodada" type="button">Nova rodada</button>
+      </div>
+    </header>
+    <div class="varal-luzes" aria-hidden="true"></div>
+
+    <p class="aviso" id="aviso-armazenamento" role="status" hidden>
+      Este navegador não está salvando os dados. Não feche nem atualize a página durante a rodada.
+    </p>
+
+    <div class="palco">
+      <section class="cartela" aria-label="Sua cartela de bingo">
+        <div class="cartela-miolo">
+          <div class="bandeiras" id="bandeiras"></div>
+          <div class="grade" id="grade"></div>
+        </div>
+      </section>
+
+      <section class="colecao" aria-labelledby="titulo-colecao">
+        <h2 id="titulo-colecao">Meus selos</h2>
+        <p class="colecao-contador" id="contador-colecao"></p>
+        <ol class="miniaturas" id="miniaturas"></ol>
+        <button class="botao botao-vermelho" id="btn-album" type="button">Ver meus selos</button>
+      </section>
+
+      <section class="como-jogar" aria-labelledby="titulo-como">
+        <h2 id="titulo-como">Como jogar</h2>
+        <ul>
+          <li>Saiu a bola? Toque no número para marcar.</li>
+          <li>Marcou errado? Toque de novo para desmarcar.</li>
+          <li>Cada linha ou coluna completa vale um selo. Diagonal não conta.</li>
+          <li>Completou? Avise a família para conferir quem foi primeiro.</li>
+        </ul>
+        <img src="tucano-de-gorro.svg" alt="" width="560" height="600">
+      </section>
+    </div>
+
+    <footer class="mar" aria-hidden="true">
+      <img src="noel-treno-prancha.svg" alt="">
+      <div class="mar-ondas"></div>
+    </footer>
+  </main>
+
+  <!-- ============ ÁLBUM DE SELOS ============ -->
+  <dialog class="album" id="album" aria-labelledby="album-titulo">
+    <div class="album-capa">
+      <header class="album-topo">
+        <img src="laco-dourado.svg" alt="">
+        <div>
+          <h2 id="album-titulo">Álbum de selos</h2>
+          <p id="album-resumo"></p>
+        </div>
+        <button class="botao botao-creme botao-menor" id="btn-fechar-album" type="button">Fechar</button>
+      </header>
+      <div class="album-paginas">
+        <section class="album-pagina" aria-labelledby="album-linhas">
+          <h3 id="album-linhas">Linhas</h3>
+          <ul class="album-selos" id="album-selos-linhas"></ul>
+        </section>
+        <section class="album-pagina" aria-labelledby="album-colunas">
+          <h3 id="album-colunas">Colunas e cartela cheia</h3>
+          <ul class="album-selos" id="album-selos-colunas"></ul>
+        </section>
+      </div>
+    </div>
+    <!-- Selo ampliado, por cima do álbum -->
+    <button class="album-zoom" id="album-zoom" type="button" hidden>
+      <img alt=""><span>Toque para voltar ao álbum</span>
+    </button>
+  </dialog>
+
+  <!-- ============ CONFIRMAÇÃO DE NOVA RODADA ============ -->
+  <dialog class="confirmacao" id="confirmacao" aria-labelledby="confirmacao-titulo" aria-describedby="confirmacao-texto">
+    <img src="biscoito-de-gengibre.svg" alt="">
+    <h2 id="confirmacao-titulo">Começar outra rodada?</h2>
+    <p id="confirmacao-texto">Sua cartela, as marcações e os selos desta rodada serão trocados por uma cartela nova. Seu nome continua salvo.</p>
+    <div>
+      <button class="botao botao-vermelho" id="btn-confirmar-rodada" type="button">Sim, nova cartela</button>
+      <button class="botao botao-creme" id="btn-cancelar-rodada" type="button">Ficar com esta</button>
+    </div>
+  </dialog>
+
+  <!-- ============ COMEMORAÇÃO (preenchida pelo script) ============ -->
+  <div class="festa" id="festa" hidden>
+    <div class="festa-fundo"><div class="festa-raios"></div></div>
+    <div class="festa-confetes" id="festa-confetes"></div>
+    <div class="festa-conteudo">
+      <div class="letreiro letreiro-creme festa-titulo" id="festa-titulo"></div>
+      <div class="festa-selos" id="festa-selos"></div>
+      <p class="festa-mensagem" id="festa-mensagem"></p>
+      <p class="festa-dica">Toque para voltar à cartela</p>
+    </div>
+  </div>
+  <p class="so-leitor" id="anuncio" role="status" aria-live="polite"></p>
+
+  <!-- Toldo que desce e sobe na troca de telas -->
+  <div class="cortina" id="cortina" aria-hidden="true"></div>
+
+  <noscript><p class="aviso">Ative o JavaScript do navegador para gerar sua cartela.</p></noscript>
+  <script src="script.js"></script>
+</body>
+</html>

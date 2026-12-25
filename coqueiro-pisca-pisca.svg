@@ -1,0 +1,29 @@
+<svg width="560" height="800" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 800" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>Coqueiro com pisca-pisca</title>
+<defs><path id="cF" d="M0 6C34-58 122-84 184-40c30 22 44 52 46 92-12-16-20-24-30-28 2 18 0 32-6 46-8-24-16-40-28-50 0 20-4 36-12 48-4-24-12-44-24-54-2 18-8 32-18 42-2-20-10-38-22-46-4 14-12 26-22 32 0-18-10-32-22-36C30 12 16 14 0 6Z"/><path id="cV" d="M22-4C70-42 140-44 192 8"/></defs>
+<g stroke="#12382C" stroke-width="7">
+<path d="M52 752c50-46 134-62 226-62s182 18 232 62c-120 24-330 26-458 0Z" fill="#E9D2A3"/>
+<path d="M108 744c14-8 30-8 44 0M402 738c14-8 30-8 44 0" stroke="#C78F2E" stroke-width="6"/>
+<path d="M240 712c22-130 40-270 18-438l48-6c30 160 20 310 18 444-26 12-58 12-84 0Z" fill="#A8643C"/>
+<path d="M264 318c18 10 34 8 48-2M268 374c18 10 36 8 52-2M266 432c20 10 40 8 56-2M262 492c20 10 44 8 62-2M256 552c22 10 48 10 68-2M250 612c24 12 52 10 74-2M246 668c24 12 52 10 78 0" stroke-width="6"/>
+</g>
+<g stroke="#12382C" stroke-width="7" fill="#2F7455">
+<g transform="translate(284 262) rotate(38)"><use href="#cF" fill="#174B3A"/><use href="#cV" stroke="#8DB37A" stroke-width="6" fill="none"/></g>
+<g transform="translate(280 262) scale(-1 1) rotate(38)"><use href="#cF" fill="#174B3A"/><use href="#cV" stroke="#8DB37A" stroke-width="6" fill="none"/></g>
+<g transform="translate(288 252) rotate(-64)scale(.8)"><use href="#cF" fill="#174B3A"/><use href="#cV" stroke="#8DB37A" stroke-width="7" fill="none"/></g>
+<g transform="translate(276 252) scale(-1 1) rotate(-60)scale(.84)"><use href="#cF" fill="#174B3A"/><use href="#cV" stroke="#8DB37A" stroke-width="7" fill="none"/></g>
+<g transform="translate(286 256) rotate(-12)"><use href="#cF"/><use href="#cV" stroke="#8DB37A" stroke-width="6" fill="none"/></g>
+<g transform="translate(278 256) scale(-1 1) rotate(-10)"><use href="#cF"/><use href="#cV" stroke="#8DB37A" stroke-width="6" fill="none"/></g>
+</g>
+<g stroke="#12382C" stroke-width="7">
+<circle cx="252" cy="286" r="27" fill="#D94F40"/><circle cx="312" cy="290" r="27" fill="#E6B94F"/><circle cx="282" cy="314" r="27" fill="#A9D8DF"/>
+<path d="M240 280c2-6 6-10 12-12M300 284c2-6 6-10 12-12M270 308c2-6 6-10 12-12" stroke="#FFF9EC" stroke-width="6"/>
+<path d="M282 92 302 140l52 4-40 34 13 51-45-28-45 28 13-51-40-34 52-4Z" fill="#E6B94F"/><path d="M282 124v46M260 160l22 12 22-12" stroke="#C78F2E" stroke-width="6"/>
+<path d="M318 374c-4 46-70 38-72 84M320 458c-4 48-78 44-82 90M320 548c-4 48-88 44-90 92M320 638c-4 34-40 44-64 58" stroke-width="6"/>
+</g>
+<g stroke="#12382C" stroke-width="6"><g id="cL"><ellipse cx="318" cy="418" rx="12" ry="17" fill="#E6B94F" transform="rotate(-24 318 418)"/><ellipse cx="268" cy="444" rx="12" ry="17" fill="#D94F40" transform="rotate(20 268 444)"/></g>
+<ellipse cx="318" cy="510" rx="12" ry="17" fill="#A9D8DF" transform="rotate(-24 318 510)"/><ellipse cx="264" cy="536" rx="12" ry="17" fill="#E6B94F" transform="rotate(20 264 536)"/><ellipse cx="316" cy="600" rx="12" ry="17" fill="#D94F40" transform="rotate(-24 316 600)"/><ellipse cx="256" cy="630" rx="12" ry="17" fill="#A9D8DF" transform="rotate(20 256 630)"/><ellipse cx="312" cy="684" rx="12" ry="17" fill="#E6B94F" transform="rotate(-24 312 684)"/></g>
+<g stroke="#12382C" stroke-width="7">
+<path d="M352 658 446 654l4 88-96 2Z" fill="#D94F40"/><path d="M390 656h20l2 88h-20Z" fill="#F5EBD5"/><path d="M400 656c-30-6-44-34-24-42 14-4 24 18 24 42 0-24 14-46 28-40 18 10 2 36-28 40Z" fill="#F5EBD5"/>
+<path d="M128 684 214 690l-4 62-84-4Z" fill="#A9D8DF"/><path d="M126 712l86 6" stroke="#174B3A" stroke-width="13"/>
+</g></svg>

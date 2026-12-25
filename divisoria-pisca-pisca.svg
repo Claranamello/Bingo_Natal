@@ -1,0 +1,15 @@
+<svg width="1200" height="130" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 1200 130">
+<title>Divisória pisca-pisca</title>
+<g stroke="#12382C" stroke-width="7"><path d="M-300 20c100 52 200 52 300 0c100 52 200 52 300 0c100 52 200 52 300 0c100 52 200 52 300 0c100 52 200 52 300 0c100 52 200 52 300 0"/><g transform="translate(50.0 41.7) rotate(10) scale(.8)"><path d="M-9-4h18v18h-18Z" fill="#174B3A"/><path d="M-10 16h20c14 20 8 42-10 52-18-10-24-32-10-52Z" fill="#D94F40"/></g>
+<g transform="translate(150.0 59.0) rotate(0) scale(.8)"><path d="M-9-4h18v18h-18Z" fill="#174B3A"/><path d="M-10 16h20c14 20 8 42-10 52-18-10-24-32-10-52Z" fill="#E6B94F"/></g>
+<g transform="translate(250.0 41.7) rotate(-10) scale(.8)"><path d="M-9-4h18v18h-18Z" fill="#174B3A"/><path d="M-10 16h20c14 20 8 42-10 52-18-10-24-32-10-52Z" fill="#A9D8DF"/></g>
+<g transform="translate(350.0 41.7) rotate(10) scale(.8)"><path d="M-9-4h18v18h-18Z" fill="#174B3A"/><path d="M-10 16h20c14 20 8 42-10 52-18-10-24-32-10-52Z" fill="#FFF9EC"/></g>
+<g transform="translate(450.0 59.0) rotate(0) scale(.8)"><path d="M-9-4h18v18h-18Z" fill="#174B3A"/><path d="M-10 16h20c14 20 8 42-10 52-18-10-24-32-10-52Z" fill="#D94F40"/></g>
+<g transform="translate(550.0 41.7) rotate(-10) scale(.8)"><path d="M-9-4h18v18h-18Z" fill="#174B3A"/><path d="M-10 16h20c14 20 8 42-10 52-18-10-24-32-10-52Z" fill="#E6B94F"/></g>
+<g transform="translate(650.0 41.7) rotate(10) scale(.8)"><path d="M-9-4h18v18h-18Z" fill="#174B3A"/><path d="M-10 16h20c14 20 8 42-10 52-18-10-24-32-10-52Z" fill="#A9D8DF"/></g>
+<g transform="translate(750.0 59.0) rotate(0) scale(.8)"><path d="M-9-4h18v18h-18Z" fill="#174B3A"/><path d="M-10 16h20c14 20 8 42-10 52-18-10-24-32-10-52Z" fill="#FFF9EC"/></g>
+<g transform="translate(850.0 41.7) rotate(-10) scale(.8)"><path d="M-9-4h18v18h-18Z" fill="#174B3A"/><path d="M-10 16h20c14 20 8 42-10 52-18-10-24-32-10-52Z" fill="#D94F40"/></g>
+<g transform="translate(950.0 41.7) rotate(10) scale(.8)"><path d="M-9-4h18v18h-18Z" fill="#174B3A"/><path d="M-10 16h20c14 20 8 42-10 52-18-10-24-32-10-52Z" fill="#E6B94F"/></g>
+<g transform="translate(1050.0 59.0) rotate(0) scale(.8)"><path d="M-9-4h18v18h-18Z" fill="#174B3A"/><path d="M-10 16h20c14 20 8 42-10 52-18-10-24-32-10-52Z" fill="#A9D8DF"/></g>
+<g transform="translate(1150.0 41.7) rotate(-10) scale(.8)"><path d="M-9-4h18v18h-18Z" fill="#174B3A"/><path d="M-10 16h20c14 20 8 42-10 52-18-10-24-32-10-52Z" fill="#FFF9EC"/></g></g>
+</svg>
